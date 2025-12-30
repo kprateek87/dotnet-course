@@ -1,0 +1,14 @@
+D:\csharp\1. intro\bin\Debug\net9.0\1. intro.exe
+D:\csharp\1. intro\bin\Debug\net9.0\1. intro.deps.json
+D:\csharp\1. intro\bin\Debug\net9.0\1. intro.runtimeconfig.json
+D:\csharp\1. intro\bin\Debug\net9.0\1. intro.dll
+D:\csharp\1. intro\bin\Debug\net9.0\1. intro.pdb
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.AssemblyInfoInputs.cache
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.AssemblyInfo.cs
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.csproj.CoreCompileInputs.cache
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.dll
+D:\csharp\1. intro\obj\Debug\net9.0\refint\1. intro.dll
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.pdb
+D:\csharp\1. intro\obj\Debug\net9.0\1. intro.genruntimeconfig.cache
+D:\csharp\1. intro\obj\Debug\net9.0\ref\1. intro.dll

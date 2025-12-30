@@ -1,0 +1,14 @@
+D:\csharp\5.nestediteration\bin\Debug\net9.0\5.nestediteration.exe
+D:\csharp\5.nestediteration\bin\Debug\net9.0\5.nestediteration.deps.json
+D:\csharp\5.nestediteration\bin\Debug\net9.0\5.nestediteration.runtimeconfig.json
+D:\csharp\5.nestediteration\bin\Debug\net9.0\5.nestediteration.dll
+D:\csharp\5.nestediteration\bin\Debug\net9.0\5.nestediteration.pdb
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.AssemblyInfoInputs.cache
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.AssemblyInfo.cs
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.csproj.CoreCompileInputs.cache
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.dll
+D:\csharp\5.nestediteration\obj\Debug\net9.0\refint\5.nestediteration.dll
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.pdb
+D:\csharp\5.nestediteration\obj\Debug\net9.0\5.nestediteration.genruntimeconfig.cache
+D:\csharp\5.nestediteration\obj\Debug\net9.0\ref\5.nestediteration.dll

@@ -1,0 +1,14 @@
+D:\csharp\2.GPACalculator\bin\Debug\net9.0\2.GPACalculator.exe
+D:\csharp\2.GPACalculator\bin\Debug\net9.0\2.GPACalculator.deps.json
+D:\csharp\2.GPACalculator\bin\Debug\net9.0\2.GPACalculator.runtimeconfig.json
+D:\csharp\2.GPACalculator\bin\Debug\net9.0\2.GPACalculator.dll
+D:\csharp\2.GPACalculator\bin\Debug\net9.0\2.GPACalculator.pdb
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.AssemblyInfoInputs.cache
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.AssemblyInfo.cs
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.csproj.CoreCompileInputs.cache
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.dll
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\refint\2.GPACalculator.dll
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.pdb
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\2.GPACalculator.genruntimeconfig.cache
+D:\csharp\2.GPACalculator\obj\Debug\net9.0\ref\2.GPACalculator.dll

@@ -1,0 +1,14 @@
+D:\csharp\7.switchcase\bin\Debug\net9.0\7.switchcase.exe
+D:\csharp\7.switchcase\bin\Debug\net9.0\7.switchcase.deps.json
+D:\csharp\7.switchcase\bin\Debug\net9.0\7.switchcase.runtimeconfig.json
+D:\csharp\7.switchcase\bin\Debug\net9.0\7.switchcase.dll
+D:\csharp\7.switchcase\bin\Debug\net9.0\7.switchcase.pdb
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.AssemblyInfoInputs.cache
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.AssemblyInfo.cs
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.csproj.CoreCompileInputs.cache
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.dll
+D:\csharp\7.switchcase\obj\Debug\net9.0\refint\7.switchcase.dll
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.pdb
+D:\csharp\7.switchcase\obj\Debug\net9.0\7.switchcase.genruntimeconfig.cache
+D:\csharp\7.switchcase\obj\Debug\net9.0\ref\7.switchcase.dll

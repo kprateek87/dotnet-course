@@ -1,0 +1,14 @@
+D:\csharp\6.conditionals\bin\Debug\net9.0\6.conditionals.exe
+D:\csharp\6.conditionals\bin\Debug\net9.0\6.conditionals.deps.json
+D:\csharp\6.conditionals\bin\Debug\net9.0\6.conditionals.runtimeconfig.json
+D:\csharp\6.conditionals\bin\Debug\net9.0\6.conditionals.dll
+D:\csharp\6.conditionals\bin\Debug\net9.0\6.conditionals.pdb
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.AssemblyInfoInputs.cache
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.AssemblyInfo.cs
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.csproj.CoreCompileInputs.cache
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.dll
+D:\csharp\6.conditionals\obj\Debug\net9.0\refint\6.conditionals.dll
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.pdb
+D:\csharp\6.conditionals\obj\Debug\net9.0\6.conditionals.genruntimeconfig.cache
+D:\csharp\6.conditionals\obj\Debug\net9.0\ref\6.conditionals.dll

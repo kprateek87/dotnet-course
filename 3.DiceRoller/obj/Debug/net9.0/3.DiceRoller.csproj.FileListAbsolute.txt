@@ -1,0 +1,14 @@
+D:\csharp\3.DiceRoller\bin\Debug\net9.0\3.DiceRoller.exe
+D:\csharp\3.DiceRoller\bin\Debug\net9.0\3.DiceRoller.deps.json
+D:\csharp\3.DiceRoller\bin\Debug\net9.0\3.DiceRoller.runtimeconfig.json
+D:\csharp\3.DiceRoller\bin\Debug\net9.0\3.DiceRoller.dll
+D:\csharp\3.DiceRoller\bin\Debug\net9.0\3.DiceRoller.pdb
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.AssemblyInfoInputs.cache
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.AssemblyInfo.cs
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.csproj.CoreCompileInputs.cache
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.dll
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\refint\3.DiceRoller.dll
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.pdb
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\3.DiceRoller.genruntimeconfig.cache
+D:\csharp\3.DiceRoller\obj\Debug\net9.0\ref\3.DiceRoller.dll

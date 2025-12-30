@@ -1,0 +1,14 @@
+D:\csharp\4.foreachImplement\bin\Debug\net9.0\4.foreachImplement.exe
+D:\csharp\4.foreachImplement\bin\Debug\net9.0\4.foreachImplement.deps.json
+D:\csharp\4.foreachImplement\bin\Debug\net9.0\4.foreachImplement.runtimeconfig.json
+D:\csharp\4.foreachImplement\bin\Debug\net9.0\4.foreachImplement.dll
+D:\csharp\4.foreachImplement\bin\Debug\net9.0\4.foreachImplement.pdb
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.AssemblyInfoInputs.cache
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.AssemblyInfo.cs
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.csproj.CoreCompileInputs.cache
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.dll
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\refint\4.foreachImplement.dll
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.pdb
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\4.foreachImplement.genruntimeconfig.cache
+D:\csharp\4.foreachImplement\obj\Debug\net9.0\ref\4.foreachImplement.dll
